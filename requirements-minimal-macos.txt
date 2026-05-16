@@ -1,0 +1,16 @@
+ipykernel
+joblib
+matplotlib
+numpy
+openpyxl
+pandas
+plotly
+pyarrow
+PyYAML
+scikit-learn
+scipy
+seaborn
+shap
+tqdm
+wandb
+xgboost
